@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AsciiArt/AsciiArt.vcxproj" Id="4f3435cc-ed13-4d59-b4f6-10a15b5190bb" />
+</Solution>
